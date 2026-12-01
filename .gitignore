@@ -1,0 +1,42 @@
+# Compiled binaries and executables
+*.exe
+*.out
+*.app
+
+# Object and intermediate build files
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.gch
+*.pch
+
+# Build directories
+build/
+bin/
+obj/
+out/
+dist/
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Editor / IDE files
+.vscode/*.log
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
