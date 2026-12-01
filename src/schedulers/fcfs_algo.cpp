@@ -48,31 +48,33 @@ void FCFS_ALGO::runFCFS(int processes, std::vector<int> arrivalTimes, std::vecto
         start_Time += burstTimes[i];
         wait_Time += turn_AroundTime - burstTimes[i];
         respone_Time += start_Time - arrivalTimes[i];
-
-
+        
+        
         std::cout << "\n";
     }
     
 }
 
-void FCFS_ALGO::responseTime(int responseTime){
-    std::cout << "Response Time: " << responseTime << "\n";
-}
-
-
-void FCFS_ALGO::waitingTime(int waitingTime){
+int FCFS_ALGO::arrivalTime(int arrivalTime){
     
-
-    std::cout << "Waiting Time: " << waitingTime << "\n";
-
-
+    std::cout << "Arrival Time: " << arrivalTime << "\n";
+    
+    return arrivalTime;
+    
 }
 
-void FCFS_ALGO::turnAroundTime(int turnAroundTime){
+int FCFS_ALGO::burstTime(int burstTime){
+    
+    std::cout << "Burst Time: " << burstTime << "\n";
+    
+    return burstTime;
+}
 
+int FCFS_ALGO::startTime(int startTime){
 
-    std::cout << "Turn Around Time: " << turnAroundTime << "\n";
+    std::cout << "Start Time: " << startTime << "\n";
 
+    return startTime;
 
 }
 
@@ -84,12 +86,23 @@ int FCFS_ALGO::completionTime(int startTime, int burstTimes){
 
 }
 
-int FCFS_ALGO::startTime(int startTime){
+void FCFS_ALGO::turnAroundTime(int turnAroundTime){
 
-    std::cout << "Start Time: " << startTime << "\n";
 
-    return startTime;
+    std::cout << "Turn Around Time: " << turnAroundTime << "\n";
 
+}
+
+void FCFS_ALGO::waitingTime(int waitingTime){
+    
+
+    std::cout << "Waiting Time: " << waitingTime << "\n";
+
+}
+
+
+void FCFS_ALGO::responseTime(int responseTime){
+    std::cout << "Response Time: " << responseTime << "\n";
 }
 
 void FCFS_ALGO::processLabeller(int process){
@@ -99,20 +112,6 @@ void FCFS_ALGO::processLabeller(int process){
 
 }
 
-int FCFS_ALGO::arrivalTime(int arrivalTime){
-
-    std::cout << "Arrival Time: " << arrivalTime << "\n";
-
-    return arrivalTime;
-
-}
-
-int FCFS_ALGO::burstTime(int burstTime){
-
-    std::cout << "Burst Time: " << burstTime << "\n";
-
-    return burstTime;
-}
 
 
 
