@@ -15,7 +15,7 @@ void FCFS_ALGO::runFCFS(int processes, std::vector<int> arrivalTimes, std::vecto
     std::cout << "==========FCFS Algorithm=======\n";
     
     for (int i = 0; i < processes; i++) {
-        
+    
         processLabeller(i);
         arrivalTime(arrivalTimes[i]);
         burstTime(burstTimes[i]);
