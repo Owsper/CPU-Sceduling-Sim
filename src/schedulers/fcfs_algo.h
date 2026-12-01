@@ -18,7 +18,6 @@ class FCFS_ALGO{
         
         
     public:
-
         void runFCFS(int processes, std::vector<int> arrivalTimes, std::vector<int> burstTimes);
 
 
