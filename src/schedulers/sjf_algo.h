@@ -1,14 +1,13 @@
 #pragma once
 #include <string>
+#include <vector>
 
 
 class SJF_ALGO{
 
     private:
-        void processLabeller(int process);
         
     public:
-
-
-
+        void runSJF(struct Input input);
+ 
 };
