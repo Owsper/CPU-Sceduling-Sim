@@ -1,49 +1,54 @@
 #include <iostream>
 #include "schedulers/fcfs_algo.h"
+#include "schedulers/sjf_algo.h"
+#include "schedulers/type.h"
+
+
 #include <vector>
+
+std::string processLabeller(int process){
+    return "P" + std::to_string(process);
+}
 
 int main(){
 
-    int process;
+    int processes;
 
-    int arrivalTime;
+    Process process;
+    Input input;
 
-    int burstTime;
-
-    std::vector<int> arrivalTimes;
-    std::vector<int> burstTimes;
+    SJF_ALGO sjf;
     
     std::cout << "Enter the number of processes: ";
-    std::cin >> process;
+    std::cin >> processes;
     
 
-    for (int i = 1; i <= process; i++) {
+    for (int i = 1; i <= processes; i++) {
+        
+        process.processID = processLabeller(i);
+
         std::cout << "Enter the arrival time of process " << i << ": ";
-        std::cin >> arrivalTime;
-        arrivalTimes.push_back(arrivalTime);
+        std::cin >> process.arrivalTime;
+
+        input.process.push_back(process);
     }
 
-    for (int i = 1; i <= process; i++) {
-        std::cout << "Enter the burst time of process " << i << ": ";
-        std::cin >> burstTime;
-        burstTimes.push_back(burstTime);
+    for (int i = 1; i <= processes; i++) {
+
+        std::cout << "Enter the burst time of process: " << i << ": ";
+        std::cin >> input.process[i-1].burstTime;
+
     }
 
 
-    FCFS_ALGO fcfsAlgo;
-    fcfsAlgo.runFCFS(process, arrivalTimes, burstTimes);
-
-    
-
-    
+    sjf.runSJF(input);
 
 
 
 
-
-
-    
     return 0;
 }
+
+
 
 
