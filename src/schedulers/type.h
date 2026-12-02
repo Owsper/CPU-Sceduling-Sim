@@ -1,5 +1,4 @@
-#ifndef TYPE_H
-#define TYPE_H
+#pragma once
 
 #include <string>
 #include <vector>
@@ -19,4 +18,3 @@ struct Input{
 
 };
 
-#endif
