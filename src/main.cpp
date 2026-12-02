@@ -1,5 +1,6 @@
 #include <iostream>
 #include "schedulers/fcfs_algo.h"
+#include "schedulers/sjf_algo.h"
 #include "schedulers/type.h"
 
 
@@ -17,6 +18,7 @@ int main(){
     Input input;
 
     FCFS_ALGO fcfs;
+    SJF_ALGO sjf;
 
     
     std::cout << "Enter the number of processes: ";
