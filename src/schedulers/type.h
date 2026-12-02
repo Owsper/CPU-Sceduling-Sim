@@ -1,3 +1,6 @@
+#ifndef TYPE_H
+#define TYPE_H
+
 #include <string>
 #include <vector>
 
@@ -15,3 +18,5 @@ struct Input{
     std::vector<Process> process;
 
 };
+
+#endif
