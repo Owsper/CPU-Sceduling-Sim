@@ -21,7 +21,7 @@ The **First-Come, First-Served (FCFS)** scheduler is currently implemented. Othe
 - Run FCFS using the processes' input order.
 - Display each process's start time, completion time, turnaround time, waiting time, and response time.
 
-Processes are currently labeled starting at `P0`. The current implementation does not sort processes by arrival time, so enter them in arrival order for a standard FCFS schedule. FCFS is non-preemptive: once a process starts, it runs until its CPU burst is complete.
+Processes are currently labeled starting at `P1`. The current implementation does not sort processes by arrival time, so enter them in arrival order for a standard FCFS schedule. FCFS is non-preemptive: once a process starts, it runs until its CPU burst is complete.
 
 ## Scheduling metrics
 
