@@ -1,6 +1,5 @@
 #include <iostream>
 #include "schedulers/fcfs_algo.h"
-#include "schedulers/sjf_algo.h"
 #include "schedulers/type.h"
 
 
@@ -17,7 +16,8 @@ int main(){
     Process process;
     Input input;
 
-    SJF_ALGO sjf;
+    FCFS_ALGO fcfs;
+
     
     std::cout << "Enter the number of processes: ";
     std::cin >> processes;
@@ -41,10 +41,7 @@ int main(){
     }
 
 
-    sjf.runSJF(input);
-
-
-
+    fcfs.runFCFS(input);
 
     return 0;
 }
