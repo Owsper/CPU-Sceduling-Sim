@@ -208,7 +208,7 @@ These are the honest limits of the current code, and the natural next things to 
 - [x] First-Come, First-Served (FCFS)
 - [x] Shortest Job First (SJF, non-preemptive)
 - [ ] Let the user choose the algorithm at run time
-- [ ] Fix SJF idle-gap handling and add SJF input validation
+- [x] Fix SJF idle-gap handling and add SJF input validation
 - [ ] Round Robin with a configurable time quantum
 - [ ] Shortest Remaining Time First (SRTF)
 - [ ] Priority scheduling (with and without aging)
